@@ -10,7 +10,7 @@ export class LoginPage extends BasePage {
         this.loginLink = page.getByRole('link', {
             name: 'Login',
             exact: true
-        });
+        }).first();
         this.email = page.getByRole('textbox', {
             name: 'E-Mail Address'
         });
