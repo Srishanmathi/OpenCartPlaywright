@@ -1,0 +1,22 @@
+import { test } from '@playwright/test';
+import { HomePage } from '../pages/HomePage.js';
+import { AddToCartPage } from '../pages/AddToCart.js';
+test('Verify Add To Cart Functionality', async ({ page }) => {
+    const home = new HomePage(page);
+    const cart = new AddToCartPage(page);
+    console.log('Step 1: Opening Website');
+    await home.openWebsite();
+    console.log('Step 2: Opening Demo Store');
+    await home.clickDemoLink();
+    console.log('Step 3: Searching MacBook');
+    await cart.searchProduct('MacBook');
+    console.log('Step 4: Opening MacBook Product');
+    await cart.openProduct();
+    console.log('Step 5: Adding Product to Cart');
+    await cart.addProductToCart();
+    console.log('Step 6: Opening Shopping Cart');
+    await cart.openCart();
+    console.log('Step 7: Verifying Product in Cart');
+    await cart.verifyProductInCart('MacBook');
+    console.log('Add To Cart Test Passed');
+});
