@@ -2,6 +2,7 @@ import { test } from '@playwright/test';
 import { HomePage } from '../pages/HomePage.js';
 import { LoginPage } from '../pages/LoginPage.js';
 import { WishlistPage } from '../pages/WishlistPage.js';
+import { loginData } from '../utils/TestData.js'
 test('Verify Add To Wishlist Functionality', async ({ page }) => {
     const home = new HomePage(page);
     const login = new LoginPage(page);
@@ -14,8 +15,8 @@ test('Verify Add To Wishlist Functionality', async ({ page }) => {
     await login.navigateToLogin();
     console.log('Step 4: Entering Login Details');
     await login.enterLoginDetails(
-        'yourregisteredemail@gmail.com',
-        'YourPassword'
+        loginData.email,
+        loginData.password
     );
     console.log('Step 5: Submitting Login Details');
     await login.submitLogin();

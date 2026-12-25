@@ -1,0 +1,28 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Navigating to Login Page
+Clicking My Account
+Clicking Login Link
+Login Page Opened Successfully
+Step 4: Entering Login Details
+Entering Email: srishanmathi2004@gmail.com
+Entering Password
+Step 5: Submitting Login Details
+Clicking Login Button
+Login Form Submitted
+Step 6: Verifying Login Success
+Verifying Login Success
+Login Success Verification Passed
+Step 7: Navigating to Logout
+Clicking My Account
+Clicking Logout Link
+Step 8: Verifying Logout Success
+Verifying Logout Success
+Expected Heading: Account Logout
+Actual Heading: Account Logout
+Logout Success Verification Passed
+User Logout Test Passed

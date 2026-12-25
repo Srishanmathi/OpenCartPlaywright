@@ -1,3 +1,4 @@
+
 import { test } from '../fixtures/customFixtures.js';
 import { loginData } from '../utils/TestData.js';
 
@@ -25,4 +26,5 @@ test('Verify User Login', async ({ homePage, loginPage }) => {
     await loginPage.verifyLoginSuccess();
 
     console.log('User Login Test Passed');
+
 });

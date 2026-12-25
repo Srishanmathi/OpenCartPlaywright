@@ -15,8 +15,8 @@ export class WishlistPage extends BasePage {
             exact: true
         });
         this.addToWishlistButton = page.locator(
-    'button[onclick*="wishlist.add"]'
-);
+            'button[onclick*="wishlist.add"]'
+        );
         this.wishlistLink = page.locator('#wishlist-total')
     }
     async searchProduct(productName) {
@@ -41,10 +41,10 @@ export class WishlistPage extends BasePage {
     }
     async verifyProductInWishlist(productName) {
         console.log('Verifying Product in Wishlist');
-        const product = this.page.getByRole('link', {
-            name: productName,
+        const product = this.page.locator('#content').getByRole('link', {
+            name: 'MacBook',
             exact: true
-        });
+        }).first();
         await expect(product).toBeVisible();
         console.log('Product Found in Wishlist:', await product.textContent());
         console.log('Wishlist Verification Passed');

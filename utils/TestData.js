@@ -1,6 +1,6 @@
 export const loginData = {
-    email: 'srishanmathi2004@gmail.com',
-    password: 'Sri@123'
+    email: process.env.TEST_EMAIL,
+    password: process.env.TEST_PASSWORD
 };
 export const registrationData = {
     firstName: 'Test',

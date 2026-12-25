@@ -1,0 +1,34 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Navigating to Login Page
+Clicking My Account
+Clicking Login Link
+Login Page Opened Successfully
+Step 4: Entering Login Details
+Entering Email: srishanmathi2004@gmail.com
+Entering Password
+Step 5: Submitting Login Details
+Clicking Login Button
+Login Form Submitted
+Step 6: Verifying Login Success
+Verifying Login Success
+Login Success Verification Passed
+Step 7: Searching MacBook
+Searching Product: MacBook
+Step 8: Opening MacBook Product
+Opening MacBook Product
+Step 9: Adding Product To Wishlist
+Adding Product to Wishlist
+Step 10: Opening Wishlist
+Opening Wishlist Page
+Current URL: https://tutorialsninja.com/demo/index.php?route=account/wishlist
+Wishlist Page Opened Successfully
+Step 11: Verifying Product In Wishlist
+Verifying Product in Wishlist
+Product Found in Wishlist: 
+Wishlist Verification Passed
+Add To Wishlist Test Passed

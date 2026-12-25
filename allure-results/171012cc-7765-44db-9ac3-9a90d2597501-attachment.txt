@@ -1,0 +1,10 @@
+[INFO] Starting Test: Verify Custom Browser Page
+[INFO] Creating New Browser Context
+[INFO] Creating New Browser Page
+Step 1 : Opening OpenCart Website
+Step 2 : Verifying Page Title
+Step 3 : Verifying Page URL
+[INFO] Custom Browser Page Completed
+[INFO] Browser Context Closed
+[INFO] Test Duration: Verify Custom Browser Page - 5.40 seconds
+[SUCCESS] Test Passed: Verify Custom Browser Page

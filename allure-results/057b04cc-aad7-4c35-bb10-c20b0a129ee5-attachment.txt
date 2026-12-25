@@ -1,0 +1,25 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Opening Desktops Category
+Opening Desktops Category
+Desktops Submeny Displayed
+Step 4: Clicking Show All Desktops
+Hovering Desktops Menu
+All Desktops Page Opened
+Step 5: Sorting Products by Price Low to High
+Selecting Price Low to High
+Price Sorting Selected
+Step 6: Verifying Sorting Selection
+Verifying Product Sorting
+Expected Sorting: Price (Low > High)
+Actual Sorting:  https://tutorialsninja.com/demo/index.php?route=product/category&path=20&sort=p.price&order=ASC
+Sorting Verification Passed
+Step 7: Verifying Products Displayed
+Verifying Products Displayed
+Total Products Displayed: 12
+Product Display Verification Passed
+Product Sorting Test Passed

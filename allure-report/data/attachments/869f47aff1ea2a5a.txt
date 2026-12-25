@@ -1,0 +1,18 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Searching MacBook
+Searching Product: MacBook
+Product Search Completed
+Step 4: Opening MacBook Product
+Opening MacBook Product
+Product Page Opened
+Step 5: Adding Product to Cart
+Adding Product to Cart
+Add to Cart Button Clicked
+Step 6: Opening Shopping Cart
+Opening Shopping Cart
+Waiting for Cart Dropdown

@@ -1,0 +1,20 @@
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Clicking My Account
+Clicking Register
+Generated Test Email: test1798180122956@gmail.com
+Entering First Name: Test
+Entering Last Name: User
+Entering Email: test1798180122956@gmail.com
+Entering Telephone: 9876543210
+Entering Password
+Confirming Password
+Accepting Privacy Policy
+Clicking Continue Button
+Verifying Registration Success
+Expected Heading: Your Account Has Been Created!
+Actual Heading: Your Account Has Been Created!
+Registration Success Heading Verified
+Continue Button Verified

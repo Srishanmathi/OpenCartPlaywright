@@ -1,0 +1,27 @@
+[INFO] Starting Test: Verify User Login
+[INFO] Initializing Home Page
+[INFO] Initializing Login Page
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Clicking Demo Link
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Navigating to Login Page
+Clicking My Account
+Clicking Login Link
+Login Page Opened Successfully
+Step 4: Entering Login Details
+Entering Email: srishanmathi2004@gmail.com
+Entering Password
+Step 5: Submitting Login Form
+Clicking Login Button
+Login Form Submitted
+Step 6: Verifying Login Success
+Verifying Login Success
+Login Success Verification Passed
+User Login Test Passed
+[INFO] Login Page Fixture Completed
+[INFO] Home Page Fixture Completed
+[INFO] Test Duration: Verify User Login - 7.37 seconds
+[SUCCESS] Test Passed: Verify User Login

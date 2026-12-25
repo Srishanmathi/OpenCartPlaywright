@@ -1,0 +1,20 @@
+[INFO] Starting Test: Verify OpenCart HomePage
+[INFO] Initializing Home Page
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Clicking Demo Link
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Verifying Page Title
+Expected Title: Your Store
+Actual Title: Your Store
+Title Verification Passed
+Step 4: Verifying Page URL
+Expected URL: https://tutorialsninja.com/demo/
+Actual URL: https://tutorialsninja.com/demo/
+URL Verification Passed
+Home Page Test Passed
+[INFO] Home Page Fixture Completed
+[INFO] Test Duration: Verify OpenCart HomePage - 2.43 seconds
+[SUCCESS] Test Passed: Verify OpenCart HomePage

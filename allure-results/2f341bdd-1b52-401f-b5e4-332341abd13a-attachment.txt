@@ -1,0 +1,33 @@
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Expected Title: Your Store
+Actual Title: Your Store
+Title Verification Passed
+Expected URL: https://tutorialsninja.com/demo/
+Actual URL: https://tutorialsninja.com/demo/
+URL Verification Passed
+Clicking My Account
+Clicking Register
+Generated Test Email:  test1798180123891@gmail.com
+Entering First Name: Test
+Entering Last Name: User
+Entering Email: test1798180123891@gmail.com
+Entering Telephone: 9876543210
+Entering Password
+Confirming Password
+Accepting Privacy Policy
+Clicking Continue Button
+Verifying Registration Success
+Expected Heading: Your Account Has Been Created!
+Actual Heading: Your Account Has Been Created!
+Registration Success Heading Verified
+Continue Button Verified
+Entering Product Name: MacBook
+Clicking Search Button
+Verifying Search Results
+Expected Heading: Search - MacBook
+Actual Heading: Search - MacBook
+Search Results Verification Passed
+Registration and Product Search Test Passed

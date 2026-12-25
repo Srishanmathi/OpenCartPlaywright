@@ -6,6 +6,7 @@ export default defineConfig({
     testDir: './tests',
 
     fullyParallel: true,
+    workers: 1,
 
     forbidOnly: !!process.env.CI,
 
@@ -15,7 +16,11 @@ export default defineConfig({
 
     reporter: [
         ['list'],
-        ['html', { open: 'never' }]
+        ['html', {
+            outputFolder: 'playwright-report',
+            open: 'never'
+        }],
+        ['allure-playwright']
     ],
 
     use: {

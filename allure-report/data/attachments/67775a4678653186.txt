@@ -1,0 +1,10 @@
+Opening Main Website
+Clicking Demo Store Link
+Verifying Page Title
+Expected Title:  Your Store
+Acutal Title:  Your Store
+Page Title Verification Passed
+Verifying Page URL
+Expected URL:  https://tutorialsninja.com/demo/
+Actual URL:  https://tutorialsninja.com/demo/
+Page URL Verification Passed

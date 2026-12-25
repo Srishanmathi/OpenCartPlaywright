@@ -41,16 +41,24 @@ export class AddToCartPage extends BasePage {
         console.log('Add to Cart Button Clicked');
     }
     async openCart() {
-        console.log('Opening Shopping Cart');
-        await this.cartButton.click();
-        console.log('Clicking View Cart')
-        const viewCartLink = this.page.getByRole('link', {
-            name: 'View Cart'
-        })
-        await viewCartLink.click()
-        await expect(this.cartHeading).toBeVisible();
-        console.log('Shopping Cart Opened');
-    }
+    console.log('Opening Shopping Cart');
+
+    await this.cartButton.click();
+
+    console.log('Clicking View Cart');
+
+    const viewCartLink = this.page.locator(
+        '#cart a[href*="route=checkout/cart"]'
+    );
+
+    await expect(viewCartLink).toBeVisible();
+
+    await viewCartLink.click();
+
+    await expect(this.cartHeading).toBeVisible();
+
+    console.log('Shopping Cart Opened');
+}
     async verifyProductInCart(productName) {
         console.log('Verifying Product in Cart');
 

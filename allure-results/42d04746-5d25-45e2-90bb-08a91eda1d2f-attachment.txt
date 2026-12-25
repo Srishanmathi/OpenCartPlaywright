@@ -1,0 +1,53 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Searching MacBook
+Searching Product: MacBook
+Product Search Completed
+Step 4: Opening MacBook Product
+Opening MacBook Product
+Product Page Opened
+Step 5: Adding Product to Cart
+Adding Product to Cart
+Add to Cart Button Clicked
+Step 6: Opening Shopping Cart
+Opening Shopping Cart
+Cart Dropdown HTML:
+
+  <button type="button" data-toggle="dropdown" data-loading-text="Loading..." class="btn btn-inverse btn-block btn-lg dropdown-toggle" aria-expanded="true"><span id="cart-total"><i class="fa fa-shopping-cart"></i> 1 item(s) - $602.00</span></button>
+  <ul class="dropdown-menu pull-right"><li>
+      <table class="table table-striped">        <tbody><tr>
+          <td class="text-center"> <a href="https://tutorialsninja.com/demo/index.php?route=product/product&amp;product_id=43"><img src="https://tutorialsninja.com/demo/image/cache/catalog/demo/macbook_1-47x47.jpg" alt="MacBook" title="MacBook" class="img-thumbnail"></a></td>
+          <td class="text-left"><a href="https://tutorialsninja.com/demo/index.php?route=product/product&amp;product_id=43">MacBook</a></td>
+          <td class="text-right">x1</td>
+          <td class="text-right">$602.00</td>
+          <td class="text-center"><button type="button" onclick="cart.remove('413266');" title="Remove" class="btn btn-danger btn-xs"><i class="fa fa-times"></i></button></td>
+        </tr>      </tbody></table>
+    </li><li>
+      <div>
+        <table class="table table-bordered">          <tbody><tr>
+            <td class="text-right"><strong>Sub-Total</strong></td>
+            <td class="text-right">$500.00</td>
+          </tr>          <tr>
+            <td class="text-right"><strong>Eco Tax (-2.00)</strong></td>
+            <td class="text-right">$2.00</td>
+          </tr>          <tr>
+            <td class="text-right"><strong>VAT (20%)</strong></td>
+            <td class="text-right">$100.00</td>
+          </tr>          <tr>
+            <td class="text-right"><strong>Total</strong></td>
+            <td class="text-right">$602.00</td>
+          </tr>        </tbody></table>
+        <p class="text-right"><a href="https://tutorialsninja.com/demo/index.php?route=checkout/cart"><strong><i class="fa fa-shopping-cart"></i>View Cart</strong></a>&nbsp;&nbsp;&nbsp;<a href="https://tutorialsninja.com/demo/index.php?route=checkout/checkout"><strong><i class="fa fa-share"></i>Checkout</strong></a></p>
+      </div>
+    </li></ul>
+
+Step 7: Verifying Product in Cart
+Verifying Product in Cart
+Expected Product: MacBook
+Actual Product: MacBook
+Product Successfully Added to Cart
+Add To Cart Test Passed

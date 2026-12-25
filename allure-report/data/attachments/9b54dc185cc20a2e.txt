@@ -1,0 +1,21 @@
+Step 1: Opening Website
+Opening Main Website
+Main Website URL: https://tutorialsninja.com/
+Step 2: Opening Demo Store
+Clicking Demo Store Link
+Demo Store Opened Successfully
+Step 3: Opening Desktops Category
+Hovering Desktops Category
+Desktops Submenu Displayed
+Step 4: Clicking Show All Desktops
+Clicking Show All Desktops
+All Desktops Page Opened
+Step 5: Verifying Category Heading
+Verifying Category Heading
+Actual Heading: Desktops
+Category Heading Verification Passed
+Step 6: Verifying Products Displayed
+Verifying Products Displayed
+Total Products Displayed: 12
+Product Display Verification Passed
+Category Navigation Test Passed
